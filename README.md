@@ -3,7 +3,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB6D9,100:DB2777&text=Nishchal%20S%20R&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=4" width="100%" alt="Pink Profile Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFB6D9,100:DB2777&text=Nishchal%20R&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn&v=4" width="100%" alt="Pink Profile Banner"/>
 </p>
 
 
