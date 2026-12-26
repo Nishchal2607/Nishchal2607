@@ -80,7 +80,7 @@ Cybersecurity Enthusiast
 <p align="center">
   <b>Languages</b>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Programming Languages"/>
 </p>
 
 <p align="center">
